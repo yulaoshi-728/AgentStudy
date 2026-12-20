@@ -1,0 +1,12 @@
+.env
+.venv/
+.tmp/
+.pip-cache/
+.pylib/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+jieba.cache
+models/
+.hf/
+.cache/
